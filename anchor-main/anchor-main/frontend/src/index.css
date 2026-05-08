@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background-color: #000000;
+  color: #e2e8f0;
+  font-family: system-ui, sans-serif;
+}
+
+body.light-theme {
+  background-color: #ffffff;
+  color: #1a1a1a;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #000000; }
+::-webkit-scrollbar-thumb { background: #333; border-radius: 3px; }
+
+.light-theme ::-webkit-scrollbar-track { background: #f0f0f0; }
+.light-theme ::-webkit-scrollbar-thumb { background: #ccc; }
